@@ -1,0 +1,117 @@
+@media (max-width: 750px) {
+  .rating-card {
+    margin-top: 28px;
+    min-width: 0;
+    padding: 24px;
+  }
+  .rating-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .rating-actions .button {
+    width: 100%;
+  }
+  .review-write {
+    text-align: center;
+  }
+}
+.faq {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 10%;
+  background: #fffaf1;
+}
+.faq-intro > p:not(.eyebrow),
+.faq-list p {
+  font-size: 18px;
+  line-height: 1.75;
+  color: #466879;
+}
+.faq-contact,
+.faq-list a {
+  color: #174c6b;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.faq-contact {
+  display: inline-block;
+  padding: 12px 0;
+}
+.faq-list details {
+  border-bottom: 1px solid #91bccc;
+}
+.faq-list details:first-child {
+  border-top: 1px solid #91bccc;
+}
+.faq-list summary {
+  cursor: pointer;
+  font-size: 19px;
+  line-height: 1.45;
+  font-weight: 700;
+  padding: 20px 28px 20px 0;
+  position: relative;
+  list-style: none;
+}
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+.faq-list summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 18px;
+  font-size: 25px;
+  color: #b65f29;
+}
+.faq-list details[open] summary::after {
+  content: "−";
+}
+.faq-list p {
+  margin: 0 0 22px;
+}
+.faq-list summary:focus-visible,
+.mobile-contact:focus-visible {
+  outline: 3px solid #b65f29;
+  outline-offset: 4px;
+}
+.mobile-contact {
+  display: none;
+}
+@media (max-width: 750px) {
+  .faq {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .faq-list summary {
+    font-size: 18px;
+  }
+  .mobile-contact {
+    display: flex;
+    position: fixed;
+    z-index: 10;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 60px;
+    padding: 12px 20px calc(12px + env(safe-area-inset-bottom));
+    background: #174c6b;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    box-shadow: 0 -3px 12px #173c3426;
+  }
+  body {
+    padding-bottom: calc(60px + env(safe-area-inset-bottom));
+  }
+  html {
+    scroll-padding-bottom: 80px;
+  }
+  footer {
+    padding-bottom: 48px;
+  }
+}
+/* Contraste de leitura e marca ampliada para telas pequenas. */

@@ -1,0 +1,27 @@
+@media (max-width: 400px) {
+  .page {
+    width: calc(100% - 24px);
+    padding-top: 12px;
+  }
+  .profile,
+  .links-section {
+    padding: 24px 20px;
+  }
+  .about-copy {
+    padding: 26px 22px;
+  }
+  .about img {
+    height: 300px;
+  }
+  h1 {
+    font-size: 34px;
+  }
+  .link-card {
+    padding: 14px;
+    grid-template-columns: 44px 1fr 16px;
+  }
+  .link-icon {
+    width: 42px;
+    height: 42px;
+  }
+}

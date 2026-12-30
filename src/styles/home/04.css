@@ -1,0 +1,123 @@
+.pill,
+.eyebrow {
+  color: #986026;
+}
+h1 em {
+  color: #b9682b;
+}
+.hero-copy > p,
+.section-top > p,
+.grid p,
+.about p,
+.contact p {
+  color: #4b6978;
+}
+.button {
+  background: #17648a;
+}
+.quick {
+  border-color: #bcd9e5;
+}
+.quick span {
+  color: #c47631;
+}
+.grid article {
+  border-color: #9ac8d9;
+}
+.about {
+  background: #e4f5fc;
+}
+.about-mark {
+  background: #adddf1;
+}
+.about-mark p {
+  color: #174c6b;
+}
+.about-mark em,
+.about-mark span {
+  color: #fffaf1;
+}
+.contact {
+  background: #174c6b;
+  color: #fffaf1;
+}
+.contact h2 {
+  color: #fff;
+}
+.contact p {
+  color: #e3f3f8;
+}
+.contact-card {
+  border-color: #78aec5;
+}
+.contact-card hr {
+  border-color: #78aec5;
+}
+.contact .button {
+  background: #fff0d9;
+  color: #174c6b;
+}
+.contact .eyebrow {
+  color: #ffca8c;
+}
+/* Mesma paleta da proposta original adaptada, com a composição editorial. */
+body,
+header,
+.hero {
+  background: #fffaf1;
+  color: #174c6b;
+}
+.logo span,
+.doctor span,
+.icon,
+.quick span,
+.image-label span {
+  color: #c87836;
+}
+.pill,
+.eyebrow {
+  color: #174c6b;
+}
+h1 em {
+  color: #b65f29;
+}
+.hero-copy > p,
+.section-top > p,
+.grid p,
+.about p,
+.contact p {
+  color: #466879;
+}
+.button {
+  background: #174c6b;
+  color: #fff;
+}
+.image-label {
+  background: #fff1dc;
+}
+.quick {
+  border-color: #c9e2eb;
+}
+.grid article {
+  border-color: #91bccc;
+}
+.about {
+  background: #e8f6fb;
+}
+.about-mark {
+  background: #aedcf0;
+}
+.about-mark p {
+  color: #174c6b;
+}
+.about-mark span,
+.about-mark em {
+  color: #fffaf1;
+}
+.contact {
+  background: #cbf0ff;
+  color: #174c6b;
+}
+.contact h2 {
+  color: #174c6b;
+}

@@ -1,0 +1,76 @@
+.hero-copy > p,
+.section-top > p,
+.grid p,
+.about p,
+.contact p,
+.gallery-heading > p,
+.reviews p:not(.eyebrow),
+.rating-card .rating-date,
+.faq-intro > p:not(.eyebrow),
+.faq-list p,
+.payment-body p {
+  color: #294f63;
+}
+h1 em,
+.rating-stars,
+.faq-list summary::after {
+  color: #984719;
+}
+.logo span,
+.doctor span,
+.icon,
+.quick span,
+.image-label span {
+  color: #a6501b;
+}
+.button,
+.contact .button,
+.mobile-contact,
+.payment-body button {
+  background: #174c6b;
+  color: #fff;
+}
+@media (max-width: 750px) {
+  header {
+    gap: 8px;
+  }
+  .logo img,
+  .footer-brand img {
+    width: 90px;
+    height: 82px;
+  }
+  .logo .logo-wordmark {
+    font-size: 17px;
+  }
+  .logo .logo-wordmark strong {
+    font-size: 21px;
+  }
+  .logo-wordmark small {
+    font-size: 10px;
+  }
+  .top-button {
+    max-width: 125px;
+  }
+}
+@media (max-width: 360px) {
+  header {
+    flex-wrap: wrap;
+    padding-top: 8px;
+    padding-bottom: 12px;
+  }
+  .top-button {
+    max-width: none;
+    margin-left: auto;
+    text-align: right;
+  }
+  .logo img {
+    width: 82px;
+    height: 76px;
+  }
+  .logo .logo-wordmark {
+    font-size: 16px;
+  }
+  .logo .logo-wordmark strong {
+    font-size: 19px;
+  }
+}

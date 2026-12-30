@@ -1,0 +1,96 @@
+/* Refinamentos da página de contatos. */
+body {
+  background: #d9f2f8;
+}
+.page {
+  width: min(100% - 32px, 660px);
+  padding-top: 32px;
+}
+.profile,
+.about,
+.links-section {
+  background: #fffbf5;
+  box-shadow: 0 12px 36px #174c6b0b;
+}
+.profile {
+  padding: 32px 36px 36px;
+}
+.profile h1 {
+  max-width: 470px;
+  margin: 0 auto;
+  font-size: clamp(36px, 5vw, 44px);
+}
+.profile > p:not(.location) {
+  max-width: 450px;
+}
+.save-contact {
+  min-height: 50px;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+.save-contact:hover {
+  background: #174c6b;
+  color: #fff;
+}
+.quick-links {
+  gap: 12px;
+  margin: 18px 0;
+}
+.link-card {
+  min-height: 88px;
+  padding: 17px 20px;
+  border: 1px solid #ffffff9c;
+  box-shadow: 0 6px 20px #174c6b0a;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+.link-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px #174c6b1a;
+}
+.link-card.primary {
+  border-color: #174c6b;
+}
+.link-card strong {
+  font-size: 18px;
+}
+.link-card small {
+  font-size: 15px;
+}
+.about img {
+  object-position: center 35%;
+}
+.links-list a:hover,
+.about-copy > a:hover,
+footer a:hover {
+  color: #a6501b;
+}
+@media (max-width: 400px) {
+  .page {
+    padding-top: 12px;
+  }
+  .profile,
+  .links-section {
+    padding: 26px 20px;
+  }
+  .profile h1 {
+    font-size: 34px;
+  }
+  .link-card {
+    padding: 14px;
+  }
+  .link-card strong {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .link-card,
+  .save-contact {
+    transition: none;
+  }
+  .link-card:hover {
+    transform: none;
+  }
+}

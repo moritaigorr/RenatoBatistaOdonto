@@ -1,0 +1,122 @@
+.about-mark em {
+  color: #f5f0e8;
+}
+.about > div:last-child > p:not(.eyebrow) {
+  margin: 25px 0;
+}
+.textlink {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: 700;
+}
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15%;
+  align-items: center;
+  background: #493a32;
+  color: #f5f0e8;
+}
+.contact h2 {
+  color: #fff;
+}
+.contact p {
+  color: #dacfc3;
+}
+.contact-card {
+  border: 1px solid #8b7768;
+  padding: 35px;
+  font-size: 13px;
+}
+.contact-card h3 {
+  font-size: 27px;
+}
+.contact-card a {
+  font-weight: 700;
+}
+.contact-card hr {
+  border: 0;
+  border-top: 1px solid #8b7768;
+  margin: 25px 0;
+}
+footer {
+  padding: 38px 8%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 12px;
+}
+@media (max-width: 750px) {
+  header {
+    height: 75px;
+    padding: 0 6%;
+  }
+  nav {
+    display: none;
+  }
+  .top-button {
+    font-size: 10px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-copy {
+    padding: 60px 7%;
+  }
+  .hero-image {
+    min-height: 440px;
+  }
+  .quick {
+    flex-direction: column;
+    gap: 0;
+    padding: 25px 7%;
+  }
+  .section {
+    padding: 75px 7%;
+  }
+  .section-top,
+  .grid,
+  .about,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+  .grid {
+    gap: 0;
+    margin-top: 30px;
+  }
+  .grid article {
+    min-height: 210px;
+  }
+  .grid h3 {
+    margin-top: 20px;
+  }
+  .about,
+  .contact {
+    gap: 35px;
+  }
+  .about-mark {
+    min-height: 330px;
+  }
+  footer {
+    flex-direction: column;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+/* Cores adaptadas do cartão digital da marca. */
+body,
+header {
+  background: #fff9ef;
+  color: #174c6b;
+}
+.logo span,
+.doctor span,
+.icon {
+  color: #cc7c35;
+}
+.hero {
+  background: #ffedd8;
+}

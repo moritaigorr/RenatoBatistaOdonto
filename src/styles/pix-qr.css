@@ -1,0 +1,20 @@
+.pix-qr {
+  margin: 20px 0;
+}
+.pix-qr svg {
+  display: block;
+  width: min(100%, 208px);
+  height: auto;
+  background: #fff;
+  border: 1px solid #c9e2eb;
+  border-radius: 8px;
+}
+.pix-qr p {
+  max-width: 360px;
+}
+.pix-qr button {
+  margin-top: 12px;
+}
+.pix-qr [role="status"] {
+  display: block;
+}

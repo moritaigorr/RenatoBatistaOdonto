@@ -1,0 +1,124 @@
+.logo img,
+.footer-brand img {
+  width: 98px;
+  height: 78px;
+  object-fit: contain;
+}
+.logo-wordmark {
+  font:
+    400 19px/0.95 "DM Serif Display",
+    Georgia,
+    serif;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.logo-wordmark strong {
+  font-weight: 400;
+  font-size: 23px;
+}
+.logo-wordmark small {
+  display: block;
+  margin-top: 5px;
+  font:
+    600 10px/1 "DM Sans",
+    sans-serif;
+  letter-spacing: 0;
+  color: #875020;
+}
+@media (max-width: 750px) {
+  .logo {
+    gap: 4px;
+  }
+  .logo img,
+  .footer-brand img {
+    width: 72px;
+    height: 66px;
+  }
+  .logo-wordmark {
+    font-size: 16px;
+  }
+  .logo-wordmark strong {
+    font-size: 19px;
+  }
+  .logo-wordmark small {
+    font-size: 9px;
+  }
+  .top-button {
+    max-width: 135px;
+  }
+}
+.logo .logo-wordmark {
+  color: #174c6b;
+  font-size: 19px;
+}
+.logo .logo-wordmark strong {
+  font-size: 23px;
+}
+@media (max-width: 750px) {
+  .logo .logo-wordmark {
+    font-size: 16px;
+  }
+  .logo .logo-wordmark strong {
+    font-size: 19px;
+  }
+}
+.reviews {
+  align-items: center;
+  gap: 8%;
+}
+.reviews-intro {
+  flex: 1;
+}
+.rating-card {
+  background: #fffaf1;
+  border: 1px solid #c9e2eb;
+  padding: 32px;
+  min-width: min(100%, 430px);
+}
+.rating-card .rating-source {
+  margin: 0;
+  font-weight: 700;
+  font-size: 17px;
+  color: #174c6b;
+}
+.rating-line {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 12px 0;
+}
+.rating-score {
+  font:
+    400 52px/1 "DM Serif Display",
+    Georgia,
+    serif;
+  color: #174c6b;
+}
+.rating-stars {
+  font-size: 26px;
+  letter-spacing: 3px;
+  color: #a85b1f;
+  white-space: nowrap;
+}
+.rating-card .rating-date {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 22px;
+  color: #466879;
+}
+.rating-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+}
+.rating-actions .button {
+  margin: 0;
+}
+.review-write {
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  padding: 10px 0;
+}

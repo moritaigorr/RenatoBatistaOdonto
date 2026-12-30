@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/acesso-rapido", "destination": "/index.html" },
+    { "source": "/acesso-rapido/", "destination": "/index.html" },
+    { "source": "/acesso-rapido.html", "destination": "/index.html" }
+  ]
+}
