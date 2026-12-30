@@ -1,0 +1,113 @@
+/* Ritmo editorial e movimento discreto para a página principal. */
+.quick {
+  position: relative;
+  gap: 24px;
+  background: #dff1f3;
+}
+.quick > div {
+  flex: 1;
+  align-items: center;
+}
+.quick span {
+  font-size: 29px;
+}
+.services {
+  background: #fffbf5;
+}
+.services .section-top {
+  align-items: end;
+}
+.services .grid {
+  gap: 18px;
+}
+.services .grid article {
+  min-height: 300px;
+  padding: 28px;
+  border: 1px solid #cce1e4;
+  border-radius: 16px;
+  background: #fff;
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+.services .grid article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px #174c6b12;
+}
+.services .grid h3 {
+  margin-top: 28px;
+}
+.about {
+  background: #e7f4f6;
+}
+.about-photo {
+  min-height: 560px;
+  height: 100%;
+  border-radius: 18px 80px 18px 18px;
+}
+.gallery-grid {
+  gap: 14px;
+}
+.gallery-grid img {
+  border-radius: 12px;
+  transition: transform 250ms ease;
+}
+.gallery-grid img:hover {
+  transform: translateY(-4px);
+}
+.reviews {
+  background: #fff1de;
+}
+.faq-list summary {
+  transition: color 180ms ease;
+}
+.faq-list summary:hover {
+  color: #a6501b;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-image {
+    animation: image-arrive 1.4s ease-out both;
+  }
+  @keyframes image-arrive {
+    from {
+      transform: scale(1.025);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+}
+@media (max-width: 750px) {
+  .quick {
+    padding: 22px 7%;
+  }
+  .quick > div + div {
+    border-top: 1px solid #c3dfe2;
+  }
+  .services .grid {
+    gap: 12px;
+  }
+  .services .grid article {
+    min-height: 0;
+    padding: 24px;
+  }
+  .services .grid h3 {
+    margin-top: 20px;
+  }
+  .about-photo {
+    min-height: 0;
+    height: 400px;
+    border-radius: 16px 55px 16px 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .services .grid article,
+  .gallery-grid img,
+  .faq-list summary {
+    transition: none;
+  }
+  .services .grid article:hover,
+  .gallery-grid img:hover {
+    transform: none;
+  }
+}

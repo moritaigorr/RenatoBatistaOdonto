@@ -1,7 +1,6 @@
-import { contactLinks, pixRecipient } from "../../config/contact";
+import { contactLinks } from "../../config/contact";
 import React from "react";
-import PixCopy from "../PixCopy";
-import PixQRCode from "../PixQRCode";
+import PixPayment from "../PixPayment";
 
 export default function MoreInformation() {
   return (
@@ -16,30 +15,28 @@ export default function MoreInformation() {
       </div>
       <div className="more-content">
         <div className="more-links">
-          <a href="/acesso-rapido">Página de acesso rápido ↗</a>
+          <a href="/acesso-rapido" target="_blank" rel="noopener noreferrer">
+            Página de acesso rápido ↗
+          </a>
           <a href="/assets/contato-renato.vcf" download>
             Salvar contato na agenda ↓
           </a>
-          <a href={contactLinks.clinicInstagram}>
+          <a
+            href={contactLinks.clinicInstagram}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Instagram O Dentista da Vovó ↗
           </a>
-          <a href={contactLinks.doctorInstagram}>Instagram Dr. Renato ↗</a>
-          <a href={contactLinks.professionalProfile}>Perfil profissional ↗</a>
-          <a href={contactLinks.linkedin}>LinkedIn ↗</a>
+          <a
+            href={contactLinks.doctorInstagram}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram Dr. Renato ↗
+          </a>
         </div>
-        <details className="payment">
-          <summary>Informações para pagamento via Pix</summary>
-          <div className="payment-body">
-            <p>Chave Pix (telefone):</p>
-            <p className="pix-key">(11) 99830-1310</p>
-            <PixCopy />
-            <PixQRCode recipient={pixRecipient} />
-            <p>
-              Antes de concluir o pagamento, confira os dados do destinatário no
-              aplicativo do seu banco.
-            </p>
-          </div>
-        </details>
+        <PixPayment />
       </div>
     </section>
   );

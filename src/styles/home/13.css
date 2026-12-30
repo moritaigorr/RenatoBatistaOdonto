@@ -1,0 +1,138 @@
+/* Abertura cinematográfica com a fotografia já presente no projeto. */
+.hero {
+  position: relative;
+  display: flex;
+  min-height: min(790px, calc(100svh - 110px));
+  overflow: hidden;
+  isolation: isolate;
+  background: #174c6b;
+}
+.hero-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  min-height: 0;
+  margin: 0;
+  border-radius: 0;
+  background-color: #123c50;
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: auto 100%;
+}
+.hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    #0b3046 0%,
+    #103c50f2 38%,
+    #103c5099 60%,
+    #103c5024 100%
+  );
+}
+.hero-copy {
+  width: min(720px, 58%);
+  padding: clamp(64px, 7vw, 106px) 0 clamp(64px, 7vw, 100px) 7%;
+  align-self: center;
+}
+.hero .pill {
+  border-color: #c9e6ec85;
+  background: #eaf8f014;
+  color: #f3fbfb;
+}
+.hero h1 {
+  max-width: 620px;
+  margin: 25px 0 24px;
+  color: #fffdf7;
+  font-size: clamp(58px, 5.7vw, 86px);
+  line-height: 1.01;
+}
+.hero h1 em {
+  color: #ffce9e;
+}
+.hero .hero-copy > p {
+  max-width: 475px;
+  color: #f2f8f6;
+  font-size: 19px;
+}
+.hero .buttons {
+  max-width: 530px;
+  margin: 32px 0 0;
+  gap: 12px 20px;
+}
+.hero .button {
+  background: #fff7e9;
+  color: #123e55;
+}
+.hero .button:hover {
+  background: #ffdfba;
+}
+.hero .phone-button {
+  border-color: #f9faf2;
+  color: #fff;
+}
+.hero .phone-button:hover {
+  background: #ffffff22;
+}
+.hero .quick-access-button,
+.hero .secondary {
+  color: #fff;
+}
+.hero .doctor {
+  margin-top: 34px;
+  color: #fff;
+}
+.hero .doctor span {
+  color: #ffce9e;
+}
+.hero .image-label {
+  right: 0;
+  left: auto;
+  bottom: 0;
+  border-radius: 18px 0 0 0;
+  background: #fffbf5;
+  color: #174c6b;
+}
+@media (min-width: 1001px) {
+  .hero-image {
+    mask-image: linear-gradient(90deg, transparent 55%, #000 73%);
+  }
+}
+@media (max-width: 750px) {
+  .hero {
+    min-height: 0;
+    align-items: stretch;
+  }
+  .hero::before {
+    background: linear-gradient(
+      90deg,
+      #0a2f45f5 0%,
+      #103c50e8 65%,
+      #103c50b8 100%
+    );
+  }
+  .hero-image {
+    background-position: 55% center;
+    background-size: cover;
+  }
+  .hero-copy {
+    width: 100%;
+    padding: 54px 7% 122px;
+  }
+  .hero h1 {
+    font-size: clamp(46px, 11vw, 68px);
+  }
+  .hero .buttons {
+    gap: 10px;
+  }
+  .hero .image-label {
+    padding: 14px 20px;
+    font-size: 14px;
+  }
+  .hero .doctor {
+    margin-top: 25px;
+  }
+}

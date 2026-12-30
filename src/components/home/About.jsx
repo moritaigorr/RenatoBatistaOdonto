@@ -23,10 +23,25 @@ export default function About() {
           próteses e implantes.
         </p>
         <p>
+          Formado em Odontologia pela Universidade Cruzeiro do Sul em 2012, tem
+          especialização em Implantodontia. Durante a graduação, foi bolsista do
+          CNPq por dois anos em um projeto de iniciação científica.
+        </p>
+        <p>
+          Sua pesquisa estudou a osmolaridade em amostras de saliva, plasma e
+          urina de pessoas com paralisia cerebral e foi publicada no periódico
+          Journal of Oral Pathology &amp; Medicine em 2011.
+        </p>
+        <p>
           Acreditamos que um bom cuidado começa com atenção, conversa e respeito
           à história de cada paciente.
         </p>
-        <a className="textlink" href={contactLinks.doctorInstagram}>
+        <a
+          className="textlink"
+          href={contactLinks.doctorInstagram}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           Conheça nosso Instagram ↗
         </a>
       </div>

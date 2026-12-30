@@ -1,0 +1,21 @@
+/* Espaçamento das seções em telas intermediárias. */
+@media (min-width: 751px) and (max-width: 1000px) {
+  header nav {
+    display: none;
+  }
+  .reviews {
+    display: block;
+  }
+  .rating-card {
+    min-width: 0;
+    max-width: 600px;
+    margin-top: 32px;
+  }
+  .more {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .more-content {
+    max-width: 600px;
+  }
+}

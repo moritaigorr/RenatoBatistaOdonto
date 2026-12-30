@@ -11,7 +11,12 @@ export default function Contact() {
           <br />o seu sorriso?
         </h2>
         <p>Estamos aqui para acolher você e sua família.</p>
-        <a className="button" href={contactLinks.whatsapp}>
+        <a
+          className="button"
+          href={contactLinks.whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           Conversar pelo WhatsApp ↗
         </a>
       </div>
@@ -23,7 +28,9 @@ export default function Contact() {
           Av. Santa Cruz, 327, sala 14, bloco 2<br />
           Jardim Vera Cruz · Sorocaba, SP
         </p>
-        <a href={contactLinks.map}>Como chegar pelo mapa ↗</a>
+        <a href={contactLinks.map} target="_blank" rel="noopener noreferrer">
+          Como chegar pelo mapa ↗
+        </a>
         <hr />
         <a className="contact-phone" href={contactLinks.phone}>
           Ligar: (11) 98983-1025

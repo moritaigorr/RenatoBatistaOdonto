@@ -6,8 +6,6 @@ export const contactLinks = {
   clinicInstagram: "https://www.instagram.com/odentistadavovo/",
   doctorInstagram: "https://www.instagram.com/odontorenatobatista/",
   email: "mailto:odontorenatobatista@gmail.com",
-  professionalProfile: "https://www.ident.com.br/renatobatista",
-  linkedin: "https://www.linkedin.com/in/odontorenatobatista",
 };
 
 export const pixKey = "11998301310";

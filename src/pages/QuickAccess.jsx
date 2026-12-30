@@ -47,7 +47,9 @@ export default function QuickAccess() {
             <br />
             Cirurgião-dentista · CRO-SP 106740
           </p>
-          <a href="/">Visitar o site completo ↗</a>
+          <a href="/" target="_blank" rel="noopener noreferrer">
+            Visitar o site completo ↗
+          </a>
         </footer>
       </main>
     </>

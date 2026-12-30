@@ -15,10 +15,13 @@ export default function About() {
           de verdade.
         </h2>
         <p>
-          O Dr. Renato Batista é cirurgião-dentista e atua com atendimento para
-          pessoas idosas e reabilitação oral.
+          O Dr. Renato Batista é cirurgião-dentista, formado pela Universidade
+          Cruzeiro do Sul, com especialização em Implantodontia. Atua no cuidado
+          de pessoas idosas e na reabilitação oral.
         </p>
-        <a href="/">Conheça nosso site completo ↗</a>
+        <a href="/" target="_blank" rel="noopener noreferrer">
+          Conheça nosso site completo ↗
+        </a>
       </div>
     </section>
   );

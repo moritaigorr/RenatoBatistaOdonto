@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { QRCodeSVG } from "qrcode.react";
 import { createPixPayload } from "../lib/pix";
-import "../styles/pix-qr.css";
 
 export default function PixQRCode({ recipient }) {
   const [status, setStatus] = useState("");
@@ -22,7 +21,11 @@ export default function PixQRCode({ recipient }) {
 
   return (
     <div className="pix-qr">
-      <p>Escaneie o QR Code com o aplicativo do seu banco.</p>
+      <p className="pix-label">PAGUE COM PIX</p>
+      <h3>Escaneie o QR Code</h3>
+      <p className="pix-instruction">
+        Abra o aplicativo do seu banco para escanear ou copie o código abaixo.
+      </p>
       <QRCodeSVG
         value={payload}
         size={208}
@@ -36,9 +39,8 @@ export default function PixQRCode({ recipient }) {
       <span role="status" aria-live="polite">
         {status}
       </span>
-      <p>
-        Informe o valor no banco e confirme o recebedor: Renato Augusto Batista
-        da Silva.
+      <p className="pix-amount-note">
+        O valor é informado no aplicativo do banco.
       </p>
     </div>
   );

@@ -1,5 +1,6 @@
 import { contactLinks } from "../../config/contact";
 import React from "react";
+import MagneticLink from "../MagneticLink";
 
 export default function Hero() {
   return (
@@ -14,17 +15,16 @@ export default function Hero() {
           confiança de quem você ama.
         </p>
         <div className="buttons">
-          <a className="button" href={contactLinks.whatsapp}>
+          <MagneticLink className="button" href={contactLinks.whatsapp}>
             Falar pelo WhatsApp <span>↗</span>
-          </a>
-          <a className="phone-button" href={contactLinks.phone}>
-            Ligar: (11) 98983-1025
-          </a>
-          <a className="quick-access-button" href="/acesso-rapido">
+          </MagneticLink>
+          <a
+            className="quick-access-button"
+            href="/acesso-rapido"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Acessar contatos rápidos ↗
-          </a>
-          <a className="secondary" href="#servicos">
-            Conheça nossos cuidados ↓
           </a>
         </div>
         <div className="doctor">
@@ -36,14 +36,13 @@ export default function Hero() {
           </p>
         </div>
       </div>
-      <div className="hero-image">
-        <div className="image-label">
-          <span>♥</span>
-          <div>
-            <strong>Um cuidado próximo</strong>
-            <br />
-            Em todas as fases da vida
-          </div>
+      <div className="hero-image" aria-hidden="true" />
+      <div className="image-label">
+        <span>♥</span>
+        <div>
+          <strong>Um cuidado próximo</strong>
+          <br />
+          Em todas as fases da vida
         </div>
       </div>
     </section>

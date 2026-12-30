@@ -1,0 +1,71 @@
+/* O conteúdo permanece legível mesmo sem suporte a animações por rolagem. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero .magnetic-link {
+    transform: translate3d(var(--magnetic-x, 0), var(--magnetic-y, 0), 0);
+    transition:
+      transform 180ms ease-out,
+      background-color 180ms ease;
+  }
+  .hero-copy h1 {
+    animation: title-enter 850ms ease-out both;
+  }
+  @keyframes title-enter {
+    from {
+      transform: translateY(18px);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .implant-story {
+      view-timeline-name: --implant-story;
+      view-timeline-axis: block;
+    }
+    .implant-crown,
+    .implant-connector,
+    .implant-root {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: --implant-story;
+      animation-range: entry 0% cover 55%;
+    }
+    .implant-crown {
+      animation-name: crown-arrive;
+    }
+    .implant-connector {
+      animation-name: connector-arrive;
+    }
+    .implant-root {
+      animation-name: root-arrive;
+    }
+    @keyframes crown-arrive {
+      from {
+        transform: translateY(-30px) rotate(-5deg);
+      }
+      to {
+        transform: translateY(0) rotate(0);
+      }
+    }
+    @keyframes connector-arrive {
+      from {
+        transform: translateY(8px);
+      }
+      to {
+        transform: translateY(0);
+      }
+    }
+    @keyframes root-arrive {
+      from {
+        transform: translateY(30px) rotate(5deg);
+      }
+      to {
+        transform: translateY(0) rotate(0);
+      }
+    }
+  }
+}

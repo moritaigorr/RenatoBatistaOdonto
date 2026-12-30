@@ -3,6 +3,7 @@ import React from "react";
 import Hero from "../components/home/Hero";
 import Highlights from "../components/home/Highlights";
 import Services from "../components/home/Services";
+import ImplantStory from "../components/home/ImplantStory";
 import About from "../components/home/About";
 import Gallery from "../components/home/Gallery";
 import Reviews from "../components/home/Reviews";
@@ -20,6 +21,11 @@ import "../styles/home/08.css";
 import "../styles/home/09.css";
 import "../styles/home/10.css";
 import "../styles/home/11.css";
+import "../styles/home/12.css";
+import "../styles/home/13.css";
+import "../styles/home/14.css";
+import "../styles/home/15.css";
+import "../styles/home/16.css";
 
 export default function Home() {
   return (
@@ -29,6 +35,8 @@ export default function Home() {
           className="logo"
           href="#inicio"
           aria-label="O Dentista da Vovó — início"
+          target="_blank"
+          rel="noopener noreferrer"
         >
           <img src="/assets/logo-simbolo-novo.png" alt="" />
           <span className="logo-wordmark">
@@ -39,11 +47,22 @@ export default function Home() {
           </span>
         </a>
         <nav aria-label="Navegação principal">
-          <a href="#servicos">Cuidados</a>
-          <a href="#doutor">O dentista</a>
-          <a href="#contato">Contato</a>
+          <a href="#servicos" target="_blank" rel="noopener noreferrer">
+            Cuidados
+          </a>
+          <a href="#doutor" target="_blank" rel="noopener noreferrer">
+            O dentista
+          </a>
+          <a href="#contato" target="_blank" rel="noopener noreferrer">
+            Contato
+          </a>
         </nav>
-        <a className="top-button" href={contactLinks.whatsapp}>
+        <a
+          className="top-button"
+          href={contactLinks.whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           WhatsApp: agendar consulta ↗
         </a>
       </header>
@@ -51,6 +70,7 @@ export default function Home() {
         <Hero />
         <Highlights />
         <Services />
+        <ImplantStory />
         <About />
         <Gallery />
         <Reviews />
@@ -63,6 +83,8 @@ export default function Home() {
           className="logo footer-brand"
           href="#inicio"
           aria-label="O Dentista da Vovó — início"
+          target="_blank"
+          rel="noopener noreferrer"
         >
           <img src="/assets/logo-simbolo-novo.png" alt="" />
           <span className="logo-wordmark">
@@ -73,12 +95,20 @@ export default function Home() {
           </span>
         </a>
         <span>Dr. Renato Batista · CRO-SP 106740</span>
-        <a href={contactLinks.clinicInstagram}>Instagram ↗</a>
+        <a
+          href={contactLinks.clinicInstagram}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram ↗
+        </a>
       </footer>
       <a
         className="mobile-contact"
         href={contactLinks.whatsapp}
         aria-label="Falar pelo WhatsApp para agendar"
+        target="_blank"
+        rel="noopener noreferrer"
       >
         Falar pelo WhatsApp <span aria-hidden="true">↗</span>
       </a>

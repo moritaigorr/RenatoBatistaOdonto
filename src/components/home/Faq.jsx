@@ -12,7 +12,12 @@ export default function Faq() {
           da consulta?
         </h2>
         <p>Você e sua família podem conversar conosco antes de agendar.</p>
-        <a className="faq-contact" href={contactLinks.whatsapp}>
+        <a
+          className="faq-contact"
+          href={contactLinks.whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           Perguntar pelo WhatsApp ↗
         </a>
       </div>
@@ -20,7 +25,14 @@ export default function Faq() {
         <details>
           <summary>Como faço para agendar uma avaliação?</summary>
           <p>
-            Fale com a equipe pelo <a href={contactLinks.whatsapp}>WhatsApp</a>{" "}
+            Fale com a equipe pelo{" "}
+            <a
+              href={contactLinks.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp
+            </a>{" "}
             ou ligue para <a href={contactLinks.phone}>(11) 98983-1025</a>. Você
             pode pedir informações sobre horários e atendimento.
           </p>
@@ -30,7 +42,13 @@ export default function Faq() {
           <p>
             Estamos no Boulevard Vila Offices, Av. Santa Cruz, 327, sala 14,
             bloco 2, Jardim Vera Cruz, Sorocaba.{" "}
-            <a href={contactLinks.map}>Abra o mapa para traçar sua rota.</a>
+            <a
+              href={contactLinks.map}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Abra o mapa para traçar sua rota.
+            </a>
           </p>
         </details>
         <details>

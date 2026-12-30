@@ -4,7 +4,12 @@ import React from "react";
 export default function QuickLinks() {
   return (
     <section className="quick-links" aria-label="Contatos principais">
-      <a className="link-card primary" href={contactLinks.whatsapp}>
+      <a
+        className="link-card primary"
+        href={contactLinks.whatsapp}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         <span className="link-icon" aria-hidden="true">
           ✆
         </span>
@@ -24,7 +29,12 @@ export default function QuickLinks() {
         </span>
         <span aria-hidden="true">↗</span>
       </a>
-      <a className="link-card" href={contactLinks.map}>
+      <a
+        className="link-card"
+        href={contactLinks.map}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         <span className="link-icon" aria-hidden="true">
           ⌖
         </span>

@@ -33,10 +33,20 @@ export default function Reviews() {
           atualizadas.
         </p>
         <div className="rating-actions">
-          <a className="button" href={contactLinks.map}>
+          <a
+            className="button"
+            href={contactLinks.map}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Ver avaliações no Google ↗
           </a>
-          <a className="review-write" href={contactLinks.review}>
+          <a
+            className="review-write"
+            href={contactLinks.review}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Escrever uma avaliação ↗
           </a>
         </div>

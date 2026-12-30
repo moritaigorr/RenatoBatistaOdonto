@@ -26,7 +26,13 @@ export default function Services() {
             Uma avaliação cuidadosa para entender as necessidades de saúde bucal
             e função mastigatória.
           </p>
-          <a href={contactLinks.whatsapp}>Saiba mais ↗</a>
+          <a
+            href={contactLinks.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Saiba mais ↗
+          </a>
         </article>
         <article>
           <div className="icon">◡</div>
@@ -35,7 +41,13 @@ export default function Services() {
             Possibilidades de tratamento conversadas e avaliadas individualmente
             para cada paciente.
           </p>
-          <a href={contactLinks.whatsapp}>Saiba mais ↗</a>
+          <a
+            href={contactLinks.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Saiba mais ↗
+          </a>
         </article>
         <article>
           <div className="icon">♡</div>
@@ -44,7 +56,13 @@ export default function Services() {
             Um cuidado com paciência e respeito, para que pacientes e familiares
             se sintam à vontade.
           </p>
-          <a href={contactLinks.whatsapp}>Converse conosco ↗</a>
+          <a
+            href={contactLinks.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Converse conosco ↗
+          </a>
         </article>
       </div>
     </section>

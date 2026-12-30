@@ -5,10 +5,13 @@ test("página principal carrega e abre o acesso rápido", async ({ page }) => {
   await expect(
     page.getByRole("heading", { name: /cuidar do sorriso/i }),
   ).toBeVisible();
-  await page.getByRole("link", { name: /acessar contatos rápidos/i }).click();
-  await expect(page).toHaveURL(/\/acesso-rapido$/);
+  const [opened] = await Promise.all([
+    page.waitForEvent("popup"),
+    page.getByRole("link", { name: /acessar contatos rápidos/i }).click(),
+  ]);
+  await expect(opened).toHaveURL(/\/acesso-rapido$/);
   await expect(
-    page.getByRole("heading", { name: /cuidado para sorrir/i }),
+    opened.getByRole("heading", { name: /cuidado para sorrir/i }),
   ).toBeVisible();
 });
 
@@ -17,10 +20,13 @@ test("botão de acesso rápido fica disponível no celular", async ({ page }) =>
   await page.goto("/");
   const link = page.getByRole("link", { name: /acessar contatos rápidos/i });
   await expect(link).toBeVisible();
-  await link.click();
-  await expect(page).toHaveURL(/\/acesso-rapido$/);
+  const [opened] = await Promise.all([
+    page.waitForEvent("popup"),
+    link.click(),
+  ]);
+  await expect(opened).toHaveURL(/\/acesso-rapido$/);
   await expect(
-    page.getByRole("heading", { name: /cuidado para sorrir/i }),
+    opened.getByRole("heading", { name: /cuidado para sorrir/i }),
   ).toBeVisible();
 });
 
@@ -29,11 +35,12 @@ test("acesso rápido abre diretamente e retorna ao site", async ({ page }) => {
   await expect(
     page.getByRole("heading", { name: /cuidado para sorrir/i }),
   ).toBeVisible();
-  await page
-    .getByRole("link", { name: /conheça nosso site completo/i })
-    .click();
+  const [opened] = await Promise.all([
+    page.waitForEvent("popup"),
+    page.getByRole("link", { name: /conheça nosso site completo/i }).click(),
+  ]);
   await expect(
-    page.getByRole("heading", { name: /cuidar do sorriso/i }),
+    opened.getByRole("heading", { name: /cuidar do sorriso/i }),
   ).toBeVisible();
 });
 
